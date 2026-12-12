@@ -1,5 +1,5 @@
 local player = game.Players.LocalPlayer
-local gui = Player:FindFirstChild("PlayerGui")
+local gui = player:FindFirstChild("PlayerGui")
 local dot = 1
 repeat
    print("Waiting".."."*dots)
